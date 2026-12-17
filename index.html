@@ -174,7 +174,7 @@
         <div id="chart3b" class="chart"></div>
       </div>
     </div>
-    <div class="note">本周前0日三大宽基合计 +148.1亿，ETF配置盘仍处6月以来累计峰值（+10,736亿），续创新高、未见降温；6月以来累计净流入 +10,736亿仍是本轮最重要边际买盘。</div>
+    <div class="note">本周前3日三大宽基合计 +148.1亿，ETF配置盘仍处6月以来累计峰值（+10,736亿），续创新高、未见降温；6月以来累计净流入 +10,736亿仍是本轮最重要边际买盘。</div>
     <div class="panel-title" style="margin-top:20px; padding-top:14px; border-top:1px dashed #dfe5ec;">汇金系ETF（国家队动向）· 23只历史汇金重仓品种<span class="src">橘子 · 日度净流入 = Δ流通份额 × VWAP · 2026-06-01 ~ 12-16</span></div>
     <div class="row2">
       <div>
@@ -623,14 +623,14 @@ window.addEventListener('load', function () {
   // 3a. broad etf week compare
   mk('chart3a').setOption({
     tooltip: { trigger: 'axis' },
-    legend: { data: ['上周(12-07~)', '本周(12-14~)'] },
+    legend: { data: ['上周(12-07~)', '本周(12-14~16)'] },
     grid: { left: 56, right: 30, top: 46, bottom: 36 },
     xAxis: { type: 'category', data: ['沪深300', '中证500', '中证1000'] },
     yAxis: { type: 'value', name: '亿元', splitLine: { lineStyle: { color: '#eef1f5' } } },
     series: [
       { name: '上周(12-07~)', type: 'bar', barWidth: '30%', itemStyle: { color: '#9db4cc', borderRadius: [3, 3, 0, 0] },
         data: [74.5443, 55.1756, 62.82], label: { show: true, position: 'top', fontSize: 11 } },
-      { name: '本周(12-14~)', type: 'bar', barWidth: '30%', itemStyle: { color: '#c0392b', borderRadius: [3, 3, 0, 0] },
+      { name: '本周(12-14~16)', type: 'bar', barWidth: '30%', itemStyle: { color: '#c0392b', borderRadius: [3, 3, 0, 0] },
         data: [14.2733, 53.4844, 80.3694], label: { show: true, position: 'bottom', fontSize: 11, color: '#c0392b' } }
     ]
   });
